@@ -1,0 +1,459 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Walk With God">
+<style>body{margin:0}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px)}</style>
+<title>Walk With God</title>
+<meta name="claude:search" content="Walk With God is a private Christian daily companion with temptation support, Bible verses, prayers, a journal, reflections, challenges and an AI study helper. Navy and gold mobile app.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* one calm column, tab bar at the bottom */
+:root{--bg:#faf6ec;--card:#fffdf8;--fg:#14213d;--mute:#5b6478;--navy:#14213d;--on-navy:#fbf5e6;--gold:#b08a3e;--line:#e6dcc5;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1427;--card:#152038;--fg:#f1ead9;--mute:#a9b0c2;--navy:#22335c;--on-navy:#fbf5e6;--gold:#d5b56a;--line:#2b3859;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1427;--card:#152038;--fg:#f1ead9;--mute:#a9b0c2;--navy:#22335c;--on-navy:#fbf5e6;--gold:#d5b56a;--line:#2b3859;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:17px/1.55 var(--sans)}
+main{max-width:620px;margin:0 auto;padding-block:20px 110px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));animation:in .4s}
+@keyframes in{from{transform:translateY(6px)}}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;text-wrap:balance}h1{font-size:2.1rem;margin:.3em 0}h2{font-size:1.45rem;margin:1.2em 0 .4em}h3{font-size:1.25rem;margin:0 0 .4em}
+a{color:inherit}.lead{font-size:1.15rem}.note{color:var(--mute);font-size:.92rem}small{color:var(--mute);font-family:var(--sans)}
+.hero{text-align:center}.hero svg{width:100%;max-width:320px}.msg{font:500 1.75rem/1.25 var(--serif);text-wrap:balance}
+.verse{background:var(--navy);color:var(--on-navy);border-radius:14px;padding:20px;margin:18px 0;border:1px solid var(--gold)}.verse small{color:var(--on-navy)}.scr{font:500 1.28rem/1.5 var(--serif)}
+button,.btn{font:600 1rem var(--sans);min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;text-decoration:none;display:inline-block}
+.gold{background:var(--gold);border-color:var(--gold);color:#0c1427}.small{min-height:36px;padding:6px 12px;font-size:.9rem}.danger{margin-top:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.row>*{flex:1;text-align:center}.row>.small{flex:0}
+.stack{display:flex;flex-direction:column;gap:8px;margin:12px 0}.stack>*{text-align:left}.stack small{display:block;font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{min-height:38px;padding:6px 12px;border-radius:99px;font-size:.9rem}.chip.on{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.steps{display:flex;gap:6px;margin-bottom:12px}.steps i{flex:1;height:8px;border-radius:9px;background:var(--line)}.steps i.on{background:var(--gold)}
+label{display:block;font-weight:600;margin:14px 0 4px}input,textarea,select{width:100%;font:1rem var(--sans);padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+form button{margin-top:12px}article,details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}.pre{white-space:pre-wrap;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}.scroll{overflow-x:auto}
+.timer{text-align:center;margin:12px 0}.breath{width:90px;height:90px;margin:10px auto;border-radius:50%;border:2px solid var(--gold);animation:b 8s ease-in-out infinite}.count{font:700 2rem var(--serif);margin:0}@keyframes b{50%{transform:scale(1.3)}}
+.bubble{white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 14px;border-radius:12px;margin:8px 0;background:var(--card);border:1px solid var(--line)}.bubble.user{margin-left:40px;background:var(--navy);color:var(--on-navy)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding:6px env(safe-area-inset-right,0px) calc(6px + env(safe-area-inset-bottom,0px)) env(safe-area-inset-left,0px)}
+nav a{flex:1;max-width:100px;text-align:center;text-decoration:none;font-size:.82rem;padding:10px 0;color:var(--mute)}nav a[aria-current]{color:var(--fg);font-weight:600;box-shadow:inset 0 3px 0 var(--gold)}
+#banner{background:var(--card);border-bottom:1px solid var(--line);padding:8px 16px;text-align:center;font-size:.9rem}
+#toast{position:fixed;bottom:90px;left:16px;right:16px;max-width:420px;margin:auto;background:var(--navy);color:var(--on-navy);border:1px solid var(--gold);border-radius:10px;padding:10px 14px;text-align:center}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<div id="banner" hidden></div>
+<main></main>
+<div id="toast" role="status" hidden></div>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#help">Help</a><a href="#scripture">Bible</a><a href="#pray">Pray</a><a href="#more">More</a></nav>
+<script>
+/* Scripture: King James Version (public domain in the US and Canada). */
+const V = {
+"1co10": {r:"1 Corinthians 10:13", c:"Resisting temptation", t:"There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.", e:"Temptation is common to everyone, and God provides a way out.", a:"Name your way of escape now: leave the room, close the app, or call someone.", q:"What way out is in front of you today?"},
+"jas47": {r:"James 4:7", c:"Resisting temptation", t:"Submit yourselves therefore to God. Resist the devil, and he will flee from you.", e:"Resisting begins with giving yourself to God first.", a:"Before arguing with a temptation, say a short prayer of surrender.", q:"What do you need to hand to God first?"},
+"mat26": {r:"Matthew 26:41", c:"Resisting temptation", t:"Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak.", e:"Jesus asks us to stay alert, knowing that good intentions need prayer.", a:"Notice the time or place where you are weakest and plan a prayer for it.", q:"When are you most likely to be caught off guard?"},
+"gal5": {r:"Galatians 5:22–23", c:"Self-control", t:"But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law.", e:"Self-control (temperance) is fruit that grows as we walk with the Spirit.", a:"Choose one fruit to practise in your next conversation.", q:"Which fruit do you most want to grow?"},
+"pro25": {r:"Proverbs 25:28", c:"Self-control", t:"He that hath no rule over his own spirit is like a city that is broken down, and without walls.", e:"Self-control protects what is precious inside you.", a:"Set one boundary today, such as a time to put your phone away.", q:"Where is your wall weakest?"},
+"2ti1": {r:"2 Timothy 1:7", c:"Self-control", t:"For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.", e:"God gives strength, love and clear thinking.", a:"Pause and ask what a sound mind would do next.", q:"Where is fear making a decision for you?"},
+"mat58": {r:"Matthew 5:8", c:"Purity and holiness", t:"Blessed are the pure in heart: for they shall see God.", e:"A heart turned wholly toward God sees Him more clearly.", a:"Turn away from one thing that clouds your heart today.", q:"What fills your thoughts most?"},
+"1th4": {r:"1 Thessalonians 4:3–5", c:"Purity and holiness", t:"For this is the will of God, even your sanctification, that ye should abstain from fornication: That every one of you should know how to possess his vessel in sanctification and honour; Not in the lust of concupiscence, even as the Gentiles which know not God:", e:"God calls us to treat our bodies, and others, with holiness and honour.", a:"Remove one source of temptation from your screen or surroundings.", q:"How can you honour God with your body today?"},
+"psa5110": {r:"Psalm 51:10", c:"Purity and holiness", t:"Create in me a clean heart, O God; and renew a right spirit within me.", e:"A clean heart is something God creates when we ask.", a:"Pray this verse slowly three times.", q:"What do you want God to renew?"},
+"jas119": {r:"James 1:19–20", c:"Anger", t:"Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath: For the wrath of man worketh not the righteousness of God.", e:"Listening first keeps anger from leading.", a:"Count to ten and ask one question before you answer.", q:"Who needs you to listen?"},
+"pro151": {r:"Proverbs 15:1", c:"Anger", t:"A soft answer turneth away wrath: but grievous words stir up anger.", e:"A gentle reply can cool a conflict.", a:"Lower your voice on your next hard reply.", q:"What would a soft answer sound like?"},
+"eph426": {r:"Ephesians 4:26", c:"Anger", t:"Be ye angry, and sin not: let not the sun go down upon your wrath:", e:"Feeling anger is not the same as sinning in it. Deal with it soon.", a:"Bring today's anger to God before you sleep.", q:"What are you still carrying?"},
+"pro1618": {r:"Proverbs 16:18", c:"Pride and humility", t:"Pride goeth before destruction, and an haughty spirit before a fall.", e:"Thinking we cannot fall makes falling more likely.", a:"Ask for help with one thing.", q:"Where do you feel you need no one?"},
+"jas46": {r:"James 4:6", c:"Pride and humility", t:"But he giveth more grace. Wherefore he saith, God resisteth the proud, but giveth grace unto the humble.", e:"Humility opens us to receive grace.", a:"Admit one mistake honestly.", q:"What is hard for you to admit?"},
+"php23": {r:"Philippians 2:3–4", c:"Pride and humility", t:"Let nothing be done through strife or vainglory; but in lowliness of mind let each esteem other better than themselves. Look not every man on his own things, but every man also on the things of others.", e:"Humility looks outward to the needs of others.", a:"Serve someone without telling anyone.", q:"Whose needs have you overlooked?"},
+"1jn19": {r:"1 John 1:9", c:"Forgiveness and repentance", t:"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.", e:"Honest confession meets God's faithfulness.", a:"Tell God plainly what happened, and follow your church's practice of confession.", q:"What do you need to bring into the light?"},
+"psa51": {r:"Psalm 51:1–12", c:"Forgiveness and repentance", t:"Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions. Wash me throughly from mine iniquity, and cleanse me from my sin. For I acknowledge my transgressions: and my sin is ever before me. Against thee, thee only, have I sinned, and done this evil in thy sight: that thou mightest be justified when thou speakest, and be clear when thou judgest. Behold, I was shapen in iniquity; and in sin did my mother conceive me. Behold, thou desirest truth in the inward parts: and in the hidden part thou shalt make me to know wisdom. Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow. Make me to hear joy and gladness; that the bones which thou hast broken may rejoice. Hide thy face from my sins, and blot out all mine iniquities. Create in me a clean heart, O God; and renew a right spirit within me. Cast me not away from thy presence; and take not thy holy spirit from me. Restore unto me the joy of thy salvation; and uphold me with thy free spirit.", e:"David's prayer of repentance asks for mercy, cleansing and restored joy.", a:"Read it aloud as your own prayer.", q:"Which line is your prayer today?"},
+"luk15": {r:"Luke 15:11–32", c:"Forgiveness and repentance", t:"And he said, A certain man had two sons: And the younger of them said to his father, Father, give me the portion of goods that falleth to me. And he divided unto them his living. And not many days after the younger son gathered all together, and took his journey into a far country, and there wasted his substance with riotous living. And when he had spent all, there arose a mighty famine in that land; and he began to be in want. And he went and joined himself to a citizen of that country; and he sent him into his fields to feed swine. And he would fain have filled his belly with the husks that the swine did eat: and no man gave unto him. And when he came to himself, he said, How many hired servants of my father's have bread enough and to spare, and I perish with hunger! I will arise and go to my father, and will say unto him, Father, I have sinned against heaven, and before thee, And am no more worthy to be called thy son: make me as one of thy hired servants. And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him. And the son said unto him, Father, I have sinned against heaven, and in thy sight, and am no more worthy to be called thy son. But the father said to his servants, Bring forth the best robe, and put it on him; and put a ring on his hand, and shoes on his feet: And bring hither the fatted calf, and kill it; and let us eat, and be merry: For this my son was dead, and is alive again; he was lost, and is found. And they began to be merry. Now his elder son was in the field: and as he came and drew nigh to the house, he heard musick and dancing. And he called one of the servants, and asked what these things meant. And he said unto him, Thy brother is come; and thy father hath killed the fatted calf, because he hath received him safe and sound. And he was angry, and would not go in: therefore came his father out, and intreated him. And he answering said to his father, Lo, these many years do I serve thee, neither transgressed I at any time thy commandment: and yet thou never gavest me a kid, that I might make merry with my friends: But as soon as this thy son was come, which hath devoured thy living with harlots, thou hast killed for him the fatted calf. And he said unto him, Son, thou art ever with me, and all that I have is thine. It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found.", e:"The father runs to meet the returning son. You can come home.", a:"Take one step back toward God today.", q:"Which son do you resemble right now?"},
+"pro35": {r:"Proverbs 3:5–6", c:"Faith and trust", t:"Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.", e:"Trust invites God into every decision.", a:"Pray before your next choice, even a small one.", q:"Which path do you need Him to direct?"},
+"heb111": {r:"Hebrews 11:1", c:"Faith and trust", t:"Now faith is the substance of things hoped for, the evidence of things not seen.", e:"Faith holds on to what we cannot yet see.", a:"Write down one hope and pray over it.", q:"What are you hoping for?"},
+"rom828": {r:"Romans 8:28", c:"Faith and trust", t:"And we know that all things work together for good to them that love God, to them who are the called according to his purpose.", e:"God can work good even through what is painful, though that does not make pain good.", a:"Look for one small mercy in a hard situation.", q:"Where have you seen good come from difficulty?"},
+"php46": {r:"Philippians 4:6–7", c:"Fear and anxiety", t:"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.", e:"\"Careful\" here means anxious. Bring worries to God with thanks.", a:"Pray one worry and one thanksgiving together.", q:"What worry can you name to God?"},
+"isa41": {r:"Isaiah 41:10", c:"Fear and anxiety", t:"Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.", e:"God's presence is the answer to fear.", a:"Say \"You are with me\" with each slow breath.", q:"Where do you need to be upheld?"},
+"psa23": {r:"Psalm 23", c:"Fear and anxiety", t:"The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me. Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over. Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.", e:"The Shepherd leads, restores and stays close in dark places.", a:"Read it slowly and rest on one line.", q:"Which line do you need most?"},
+"1co13": {r:"1 Corinthians 13:4–7", c:"Love and kindness", t:"Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up, Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil; Rejoiceth not in iniquity, but rejoiceth in the truth; Beareth all things, believeth all things, hopeth all things, endureth all things.", e:"Charity means love: patient, kind and humble in action.", a:"Put your name in place of \"charity\" and notice what to practise.", q:"Which part of love is hardest for you?"},
+"col3": {r:"Colossians 3:12–14", c:"Love and kindness", t:"Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering; Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye. And above all these things put on charity, which is the bond of perfectness.", e:"We put on kindness and forgiveness like clothing, because Christ forgave us.", a:"Choose to forgive one small offence today.", q:"Whom could you bear with more gently?"},
+"mat22": {r:"Matthew 22:37–39", c:"Love and kindness", t:"Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbour as thyself.", e:"Love of God and neighbour sums up the life of faith.", a:"Do one act for God and one for a neighbour.", q:"How will you love today?"}
+};
+
+const MESSAGES = ["God sees the battles nobody else sees.","Do not exchange your relationship with God for a temporary temptation.","Your past mistakes do not have to determine your future.","Be stronger than the temptation that is trying to separate you from God.","A small faithful step still counts.","You can begin again today.","God's mercy is greater than your mistakes.","Choose prayer over impulsive decisions.","Quiet faithfulness matters.","Guard what you let into your heart and mind."];
+const REMINDER_TEXT = ["Put God first before your day begins.","Today, choose what brings you closer to God.","Is your day reflecting who you want to become in Christ?","Thank God for today and ask for His guidance.","Temptation does not have to become action."];
+const CHALLENGE_TODAY = ["Wait five minutes before acting on any impulse.","Thank someone sincerely.","Read one Psalm without your phone nearby.","Pray for a person you find difficult.","Do one hidden act of kindness.","Keep ten minutes of silence before God.","Speak no complaint for one hour."];
+
+const P = (id,title,ref,text)=>({id,title,ref,text});
+const PRAYERS = [
+P("morning","Morning: A new day","psa5110","Lord, thank You for this morning. Create in me a clean heart. Guide my words, my choices and my thoughts, and help me put You first. Amen."),
+P("evening","Evening: Rest in mercy","psa23","Father, thank You for keeping me today. Where I did well, the glory is Yours. Where I failed, have mercy on me. Grant me peaceful rest and a faithful tomorrow. Amen."),
+P("temptation","Against temptation","1co10","Lord Jesus, I am being pulled toward what I do not want to become. You are faithful. Show me the way of escape and give me courage to take it. Amen."),
+P("forgiveness","For forgiveness","1jn19","Merciful God, I have sinned in thought, word or deed. I do not hide it from You. Forgive me, cleanse me, help me make right what I can, and teach me to forgive others. Amen."),
+P("purity","For purity","mat58","Holy God, purify my heart, my eyes and my imagination. Help me honour You with my body and see every person with dignity. Amen."),
+P("selfcontrol","For self-control","pro25","Lord, rebuild the walls of my heart. Help me pause before I act, and choose what is good over what is immediate. Amen."),
+P("patience","For patience","jas119","Father, slow my tongue and my temper. Help me listen, wait and trust Your timing. Amen."),
+P("humility","For humility","jas46","Lord, free me from pride. Teach me to receive correction, to serve quietly and to think of others. Amen."),
+P("strength","For strength","isa41","God, I am tired and weak. Strengthen me, help me and uphold me. I lean on You for this next step. Amen."),
+P("protection","For protection","psa23","Lord, my Shepherd, watch over me and those I love. Keep us from harm and from evil, and keep our hearts near You. Amen."),
+P("thanks","Thanksgiving","php46","Father, thank You for life, breath and daily bread, for mercy I did not earn and help I did not notice. Let my thanks become the way I live. Amen."),
+P("distant","When You feel far away","luk15","God, I cannot feel You, but I want to return. Meet me on the road. Stay with me in the silence and renew my desire for You. Amen."),
+P("lords","The Lord's Prayer","mat22","Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done in earth, as it is in heaven. Give us this day our daily bread. And forgive us our debts, as we forgive our debtors. And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen. (Matthew 6:9–13, KJV)")
+];
+const TRADITION_PRAYERS = {
+"Ethiopian Orthodox Tewahedo":[P("eo1","Glory to the Trinity","mat22","Glory be to the Father, and to the Son, and to the Holy Spirit, now and ever and unto ages of ages. Amen.")],
+"Eastern Orthodox":[P("jp","The Jesus Prayer","psa51","Lord Jesus Christ, Son of God, have mercy on me, a sinner.")],
+"Roman Catholic":[P("hm","Hail Mary","mat58","Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."),P("gb","Glory Be","mat22","Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.")]
+};
+
+const HELP = [
+{k:"A",label:"I am experiencing temptation",v:"1co10",why:"Being tempted is not the same as sinning. Christ Himself was tempted. God offers a way out.",act:"Change your surroundings now. Stand up and move to where other people are.",pray:"temptation",cheer:"You paused. That is already a step toward God."},
+{k:"B",label:"I am struggling with sinful thoughts",v:"psa5110",why:"A thought arriving is different from choosing to feed it. You can turn your attention elsewhere, again and again.",act:"Put the phone or trigger away, and say the verse aloud three times.",pray:"purity",cheer:"God is patient with a mind that keeps coming back."},
+{k:"C",label:"I am feeling distant from God",v:"luk15",why:"Feelings of distance come to many faithful people. They do not prove God has left.",act:"Pray one honest sentence, then message a believer you trust.",pray:"distant",cheer:"Wanting to be near Him matters."},
+{k:"D",label:"I have already committed a sin",v:"1jn19",why:"Repentance is turning back, and God welcomes it. Guilt can lead you home; despair does not need to hold you.",act:"Confess it to God now. If your church practises confession, plan when you will go. Repair any harm you can.",pray:"forgiveness",cheer:"This fall is not the end of your walk."},
+{k:"E",label:"I need strength and self-control",v:"2ti1",why:"Self-control grows with practice and with God's help, one choice at a time.",act:"Set a ten-minute timer and delay the decision until it ends. Drink water and walk.",pray:"selfcontrol",cheer:"You do not have to win the whole week, only this moment."},
+{k:"F",label:"I need help choosing what is right",v:"pro35",why:"Ask: Does this honour God? Would I be at peace if it were seen? Does it love my neighbour?",act:"Write both choices down, pray, and ask a wise person before deciding.",pray:"humility",cheer:"Asking before acting is wisdom."}
+];
+
+/* Challenges: [verse, lesson, activity, prayer] */
+const C = (id,name,aim,days)=>({id,name,aim,days});
+const CHALLENGES = [
+C("prayer","7-day prayer","Develop a consistent prayer habit",[
+["mat26","Prayer keeps us watchful.","Choose a daily prayer time and keep it.","Lord, teach me to pray."],
+["php46","Prayer can carry every worry.","List three requests and three thanks.","Father, here are my needs and my thanks."],
+["psa5110","Ask God to work within.","Pray the verse slowly three times.","Make my heart clean."],
+["psa23","Prayer can be rest.","Sit quietly with God for five minutes.","Shepherd me today."],
+["jas46","Come humbly.","Kneel or bow, if you are able.","Give me grace, Lord."],
+["col3","Pray for others.","Pray by name for three people.","Bless those I have named."],
+["pro35","Prayer guides decisions.","Pray before one real choice.","Direct my path."]]),
+C("control","7-day self-control","Practise patience and thoughtful decisions",[
+["pro25","Boundaries protect.","Set one screen boundary.","Strengthen my walls."],
+["jas119","Listen before speaking.","Ask a question before replying.","Slow my tongue."],
+["2ti1","God gives a sound mind.","Pause ten breaths before an impulse.","Give me clarity."],
+["pro151","Gentleness is strength.","Answer one tense moment softly.","Make my words gentle."],
+["1co10","There is a way out.","Write your escape plan.","Show me the way."],
+["gal5","Self-control is fruit.","Delay one want until tomorrow.","Grow Your fruit in me."],
+["jas47","Submit, then resist.","Begin a hard moment with surrender.","I am Yours; help me stand."]]),
+C("scripture","7-day Scripture","Read and reflect on one passage daily",[
+["psa23","God as Shepherd.","Read it and underline one phrase.","Restore my soul."],
+["luk15","God welcomes return.","Read it from the father's view.","Thank You for welcoming me."],
+["1co13","Love is practised.","Pick one line to live today.","Teach me to love."],
+["gal5","Fruit grows slowly.","Memorize the list of fruit.","Grow me patiently."],
+["psa51","Honest repentance.","Read it aloud.","Restore my joy."],
+["mat22","The great commandments.","Write one way to keep each.","Let me love You wholly."],
+["heb111","Faith and hope.","Write what you hope for.","Increase my faith."]]),
+C("forgive","14-day forgiveness","Practise forgiveness, humility and kindness",[
+["1jn19","Receive forgiveness first.","Confess one thing honestly.","Thank You for mercy."],
+["col3","Forgive as forgiven.","Name someone you need to forgive, privately.","Help me begin."],
+["jas46","Humility receives grace.","Admit you were wrong about something.","Humble me gently."],
+["eph426","Do not nurse anger.","Settle a small grievance before night.","Take my anger."],
+["pro151","Soft words heal.","Send one gentle message.","Guard my words."],
+["php23","Value others.","Help without being asked.","Turn my eyes outward."],
+["mat22","Love your neighbour.","Pray for the person who hurt you.","Bless them, Lord."],
+["psa51","Mercy for me too.","Read it and rest in it.","Wash me."],
+["jas119","Hear their side.","Listen without defending yourself.","Open my ears."],
+["1co13","Love keeps enduring.","Let one old score go.","Soften my memory."],
+["rom828","God can redeem.","Note one thing you learned from a hurt.","Bring good from this."],
+["pro1618","Pride blocks peace.","Apologize first where you can.","Make me willing."],
+["luk15","Celebrate restoration.","Welcome someone back warmly.","Give me a father's heart."],
+["col3","Put on love.","Forgiveness does not require returning to harm. Choose a safe act of goodwill.","Clothe me in love."]])
+];
+const walkKeys = Object.keys(V);
+const walkThemes = [["Begin with God","Pray before you look at your phone."],["Read","Read today's passage twice."],["Respond","Write one sentence in your journal."],["Serve","Do one kind act quietly."],["Guard your heart","Remove one distraction for the day."],["Give thanks","List five gifts from God."]];
+CHALLENGES.push(C("walk","30-day Walk with God","Build a steady spiritual routine",
+Array.from({length:30},(_,i)=>{const k=walkKeys[i%walkKeys.length];const th=walkThemes[i%6];return [k,th[0]+": "+V[k].e,th[1]+" Then: "+V[k].a,"Lord, help me walk with You in "+V[k].c.toLowerCase()+" today. Amen."]})));
+</script>
+<script>
+const WEB=!window.claude; /* true when hosted outside Claude */
+const $=(s,el=document)=>el.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const addDays=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const dayNum=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+const today=()=>ymd(new Date());
+const fmt=d=>d.toLocaleDateString("en-CA",{month:"short",day:"numeric"});
+const ACT={bible:"Bible reading",prayer:"Prayer",memorize:"Memorizing",reflect:"Evening reflection",church:"Church",kind:"Act of kindness"};
+const TRADITIONS=["Protestant","Ethiopian Orthodox Tewahedo","Eastern Orthodox","Roman Catholic","Other Christian tradition"];
+const TRANSLATIONS=["KJV","WEB","ESV","NIV","NKJV","NRSVUE","NABRE","AMH"];
+const defaults=()=>({tradition:"",translation:"KJV",theme:"",days:{},goals:[],challenges:{},memorized:[],reminders:{on:true,freq:"daily",list:[{time:"07:00",cat:"Morning",text:REMINDER_TEXT[0],on:true},{time:"13:00",cat:"Afternoon",text:REMINDER_TEXT[2],on:true},{time:"21:00",cat:"Evening",text:REMINDER_TEXT[3],on:true}]}});
+
+/* ---------- storage ---------- */
+let S=defaults(), journal={}, reflections={}, base=null, mode="loading", dl=null, sample=null;
+const LS="walk-with-god";
+const lsSave=()=>{try{localStorage.setItem(LS,JSON.stringify({S,journal,reflections}))}catch(e){mode="memory";banner()}};
+const chains={};
+function write(key,fn){chains[key]=(chains[key]||Promise.resolve()).then(fn).catch(()=>toast("Couldn't save. Check your connection and try again."));return chains[key]}
+function saveState(){ if(mode==="cloud") write("state",()=>base.set(JSON.parse(JSON.stringify(S)))); else if(mode!=="error") lsSave(); }
+function saveItem(col,id,val){
+  const map=col==="journal"?journal:reflections;
+  if(val) map[id]=val; else delete map[id];
+  if(mode==="cloud") write(col+id,()=>{const r=base.collection(col).doc(id);return val?r.set(val):r.delete()}); else if(mode!=="error") lsSave();
+}
+async function boot(){
+  render();
+  const use=async n=>{try{return window.claude?await window.claude.use(n):null}catch(e){return null}};
+  use("downloads").then(x=>{dl=x;});
+  use("sample").then(x=>{sample=x;if(route()[0]==="ask")render()});
+  const [db,user]=await Promise.all([use("db"),use("user")]);
+  try{
+    const uid=db&&user&&(await user.can("data.write"))!==false?await user.id():null;
+    if(uid){
+      base=db.doc("data/users/"+uid+"/state");
+      const [s,j,r]=await Promise.all([base.get(),base.collection("journal").limit(1000).get(),base.collection("reflections").limit(1000).get()]);
+      if(s.exists) S=Object.assign(defaults(),JSON.parse(JSON.stringify(s.data())));
+      j.docs.forEach(d=>journal[d.id]={...d.data()}); r.docs.forEach(d=>reflections[d.id]={...d.data()});
+      mode="cloud";
+    } else {
+      mode=WEB?"device":"local";
+      try{const o=JSON.parse(localStorage.getItem(LS));if(o){S=Object.assign(defaults(),o.S);journal=o.journal||{};reflections=o.reflections||{}}}catch(e){}
+    }
+  }catch(e){mode="error"}
+  applyTheme(); render();
+}
+function banner(){
+  const el=$("#banner");
+  el.textContent={cloud:"",device:"",loading:"Opening your private space…",local:"Your private account isn't available in this view, so entries stay on this device only.",memory:"This view can't store anything. Entries will be lost when you close it.",error:"Your saved entries couldn't be loaded, so saving is off. Close and reopen the app."}[mode];
+  el.hidden=!el.textContent;
+}
+let tt; function toast(m){const t=$("#toast");t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,3200)}
+function applyTheme(){ if(S.theme) document.documentElement.dataset.theme=S.theme; else delete document.documentElement.dataset.theme; }
+
+const dayRec=(k=today())=>S.days[k]||(S.days[k]={});
+function mark(a,v=true){ if(mode==="loading"){toast("Still loading, one moment.");return} dayRec()[a]=v; saveState(); }
+
+/* ---------- shared bits ---------- */
+const readLink=ref=>S.translation!=="KJV"?`<a href="https://www.biblegateway.com/passage/?search=${encodeURIComponent(ref)}&version=${S.translation}" target="_blank" rel="noopener">Read in ${S.translation}</a>`:"";
+function verseCard(id,full){
+  const v=V[id];
+  const long=v.t.length>420;
+  const body=long&&!full?`<details><summary>Read the passage</summary><p class="scr">${esc(v.t)}</p></details>`:`<p class="scr">${esc(v.t)}</p>`;
+  return `<div class="verse"><h3>${v.r} <small>KJV</small></h3>${body}${readLink(v.r)}</div>`;
+}
+const btn=(label,act,arg="",cls="")=>`<button class="${cls}" data-act="${act}" data-arg="${esc(arg)}">${label}</button>`;
+const nav=(label,to,cls="")=>`<a class="btn ${cls}" href="#${to}">${label}</a>`;
+const timer=(secs,id)=>`<div class="timer" id="${id}">${btn("Start "+(secs>=60?secs/60+"-minute":secs+"-second")+" timer","timer",secs+":"+id)}</div>`;
+let tick;
+function runTimer(secs,id){
+  clearInterval(tick);const end=Date.now()+secs*1000;const el=$("#"+id);
+  const steps=["Breathe in slowly. God is near.","Breathe out. Let the urgency pass.","Tell God honestly what you feel.","Ask for the strength to choose well.","What will you be glad you did tomorrow?"];
+  el.innerHTML=`<div class="breath"></div><p class="count"></p><p class="guide" aria-live="polite"></p>`;
+  const f=()=>{if(!el.isConnected){clearInterval(tick);return}const left=Math.max(0,Math.ceil((end-Date.now())/1000));
+    $(".count",el).textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0");
+    const g=left?steps[Math.floor((secs-left)/12)%steps.length]:"Amen. What is your next faithful step?";
+    if($(".guide",el).textContent!==g)$(".guide",el).textContent=g;
+    if(!left){clearInterval(tick);$(".breath",el).remove()}};
+  f();tick=setInterval(f,500);
+}
+
+/* ---------- Ethiopian calendar ---------- */
+const ETM=["Meskerem","Tikimt","Hidar","Tahsas","Tir","Yekatit","Megabit","Miazia","Ginbot","Sene","Hamle","Nehase","Pagume"];
+function toEth(d){
+  const jdn=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)+2440588;
+  const e=1723856,r=(jdn-e)%1461,n=r%365+365*Math.floor(r/1460);
+  return {y:4*Math.floor((jdn-e)/1461)+Math.floor(r/365)-Math.floor(r/1460),m:Math.floor(n/30)+1,d:n%30+1};
+}
+function fasika(y){ /* Orthodox Pascha, Gregorian, 1900-2099 */
+  const a=y%4,b=y%7,c=y%19,d=(19*c+15)%30,e=(2*a+4*b-d+34)%7,m=Math.floor((d+e+114)/31),day=(d+e+114)%31+1;
+  return new Date(y,m-1,day+13);
+}
+function fastToday(d){
+  const x=toEth(d),E=fasika(d.getFullYear()),diff=Math.round((d-E)/864e5);
+  if(diff>=-69&&diff<=-67)return "Fast of Nineveh";
+  if(diff>=-55&&diff<0)return "Great Lent (Abiy Tsom)";
+  if(diff>=50&&(x.m<11||(x.m===11&&x.d<=4))&&x.m>=8)return "Fast of the Apostles";
+  if(x.m===12&&x.d<=15)return "Filseta (Fast of the Assumption)";
+  if((x.m===3&&x.d>=15)||(x.m===4&&x.d<=28))return "Fast of the Prophets (before Christmas)";
+  if(x.m===5&&x.d===10)return "Gahad of Timket";
+  if((d.getDay()===3||d.getDay()===5)&&!(diff>=0&&diff<=49))return "Wednesday and Friday fast";
+  return "";
+}
+const SAINTS={1:"Lideta (Nativity of St Mary)",5:"Abune Gebre Menfes Kidus",7:"Holy Trinity (Selassie)",12:"St Michael",16:"Kidane Mehret",19:"St Gabriel",21:"St Mary",23:"St George",24:"Abune Tekle Haymanot",27:"Medhane Alem (Saviour of the World)",29:"Bale Wold (Feast of the Son)"};
+
+/* ---------- views ---------- */
+const route=()=>(location.hash.slice(1)||"home").split("-");
+const views={
+home(){
+  const n=dayNum(),id=walkKeys[n%walkKeys.length],v=V[id],pr=PRAYERS[n%PRAYERS.length],r=S.days[today()]||{};
+  const done=Object.keys(ACT).filter(a=>r[a]).length;
+  const now=new Date(),hm=String(now.getHours()).padStart(2,"0")+":"+String(now.getMinutes()).padStart(2,"0");
+  const due=S.reminders.on?S.reminders.list.filter(x=>x.on&&x.time<=hm).sort((a,b)=>a.time.localeCompare(b.time)).pop():null;
+  return `<div class="hero"><svg viewBox="0 0 320 110" aria-hidden="true"><g stroke="var(--gold)" fill="none" stroke-width="1.5"><path d="M20 100H300"/><path d="M105 100a55 55 0 0 1 110 0"/><path d="M160 8v54M143 24h34" stroke-width="4"/><path d="M82 70l18 8M238 70l-18 8M104 40l14 16M216 40l-14 16M60 100h24M236 100h24"/></g></svg>
+  <p class="msg">${MESSAGES[n%MESSAGES.length]}</p></div>
+  <div class="row">${nav("I Need Spiritual Help","help","gold")}${nav("Start My Daily Reflection","reflect")}</div>
+  <section><h2>Today's walk</h2><div class="steps" role="img" aria-label="${done} of 6 activities done">${Object.keys(ACT).map(a=>`<i class="${r[a]?"on":""}"></i>`).join("")}</div>
+  <div class="chips">${Object.entries(ACT).map(([a,l])=>btn((r[a]?"✓ ":"")+l,"toggle",a,r[a]?"chip on":"chip")).join("")}</div></section>
+  ${verseCard(id)}<p>${v.e}</p>
+  <section><h2>Reminder</h2><p>${esc(due?due.text:REMINDER_TEXT[n%REMINDER_TEXT.length])}</p></section>
+  <section><h2>Challenge</h2><p>${CHALLENGE_TODAY[n%CHALLENGE_TODAY.length]}</p></section>
+  <section><h2>Prayer: ${pr.title}</h2><p>${pr.text}</p></section>`;
+},
+help(k){
+  const crisis=`<p class="note">If you are in danger or thinking of harming yourself, call or text <b>9-8-8</b> (Canada and US) or your local emergency number now.</p>`;
+  const h=HELP.find(x=>x.k===k);
+  if(!h)return `<h1>I'm Being Tempted</h1><p class="lead">Pause for a moment. You don't have to act on every thought or desire. Take a breath and turn your attention toward God.</p>${timer(60,"pause")}<div class="stack">${HELP.map(x=>nav(x.label,"help-"+x.k)).join("")}</div>${crisis}`;
+  const p=PRAYERS.find(x=>x.id===h.pray);
+  return `${nav("Back","help","small")}<h1>${h.label}</h1><p class="lead">${h.cheer}</p>${verseCard(h.v)}<p>${h.why}</p>
+  <section><h2>Do this now</h2><p>${h.act}</p></section><section><h2>Pray</h2><p>${p.text}</p></section>
+  <h2>Two minutes of guided reflection</h2>${timer(120,"two")}<h2>Or pause for a minute</h2>${timer(60,"one")}${crisis}`;
+},
+scripture(id){
+  if(V[id]){const v=V[id],mem=S.memorized.includes(id);return `${nav("All verses","scripture","small")}${verseCard(id,true)}<section><h2>Meaning</h2><p>${v.e}</p></section><section><h2>Live it</h2><p>${v.a}</p></section><section><h2>Reflect</h2><p>${v.q}</p></section>
+  <div class="row">${btn("I read this","did","bible","gold")}${btn(mem?"✓ Memorized":"Mark as memorized","memo",id)}</div>`}
+  return `<h1>Scripture</h1><label for="q">Search words, a book or a topic</label><input id="q" type="search" autocomplete="off"><label for="tr">Preferred translation</label>${trSelect()}<p class="note">The text shown here is KJV. Other choices add a link that opens the passage in that translation.</p><div id="list">${verseList("")}</div>`;
+},
+pray(id){
+  const all=[...PRAYERS,...(TRADITION_PRAYERS[S.tradition]||[])],p=all.find(x=>x.id===id);
+  if(p)return `${nav("All prayers","pray","small")}<h1>${p.title}</h1><p class="scr">${p.text}</p>${verseCard(p.ref)}${timer(120,"ptimer")}${btn("I prayed","did","prayer","gold")}`;
+  const mine=Object.entries(journal).sort((a,b)=>b[0].localeCompare(a[0]));
+  return `<h1>Prayer</h1><div class="stack">${all.map(x=>nav(x.title,"pray-"+x.id)).join("")}</div>
+  <h2>My prayer journal</h2><p class="note">Private to you.</p><form data-form="journal"><label for="jt">Title</label><input id="jt" maxlength="120"><label for="jb">Your prayer</label><textarea id="jb" rows="4" maxlength="5000" required></textarea><button class="gold">Save prayer</button></form>
+  ${mine.length?mine.map(([k,e])=>`<article><h3>${esc(e.title||"Prayer")}</h3><small>${esc(e.date)}</small><p class="pre">${esc(e.body)}</p>${btn("Delete","del","journal:"+k,"small")}</article>`).join(""):`<p class="note">Your saved prayers will appear here.</p>`}`;
+},
+ask(){
+  return `<h1>Companion</h1><p class="note">An AI study helper. It is not God, a priest or a pastor, and it cannot forgive sins. Check quotations against your Bible. Messages are sent to Claude and use your Claude usage.</p>
+  <div id="chat">${chat.map(m=>`<div class="bubble ${m.role}">${esc(m.content)||"Thinking…"}</div>`).join("")||`<div class="stack">${["Explain Romans 8:28 simply","Help me build a prayer routine","I keep falling into the same temptation"].map(s=>btn(s,"suggest",s)).join("")}</div>`}</div>
+  ${sample?`<form data-form="ask"><label for="ai">Your question</label><textarea id="ai" rows="3" maxlength="2000" required></textarea><button class="gold" ${busy?"disabled":""}>${busy?"Answering…":"Ask"}</button></form>`:`<p class="note">The companion isn't available in this view. Open the app inside Claude while signed in.</p>`}`;
+},
+more(){return `<h1>More</h1><div class="stack">${nav("Evening reflection","reflect")}${nav("My growth","growth")}${nav("Grow Stronger in Faith","challenges")}${nav("Daily reminders","reminders")}${S.tradition==="Ethiopian Orthodox Tewahedo"?nav("Ethiopian Orthodox calendar","ethiopian"):""}${nav("Settings and privacy","settings")}</div>`},
+reflect(){
+  const Q=["Did I make decisions today that brought me closer to God?","Did I allow temptation to influence my decisions?","Was I patient and kind toward others?","Did I spend time reading Scripture?","What am I thankful for today?","What would I like to improve tomorrow?"];
+  const cur=reflections[today()]||{a:[]};
+  const past=Object.keys(reflections).filter(k=>k!==today()).sort().reverse();
+  return `<h1>Evening reflection</h1><p class="lead">Be honest and be gentle. This is about growth, not a score.</p><form data-form="reflect">${Q.map((q,i)=>`<label for="r${i}">${q}</label><textarea id="r${i}" rows="2" maxlength="2000">${esc(cur.a[i])}</textarea>`).join("")}<button class="gold">Save reflection</button></form>
+  ${cur.a.length?btn("Delete today's reflection","del","reflections:"+today(),"small"):""}
+  <h2>History</h2>${past.length?past.map(k=>`<details><summary>${k}</summary>${reflections[k].a.map((a,i)=>a?`<p><b>${Q[i]}</b><br><span class="pre">${esc(a)}</span></p>`:"").join("")}${btn("Delete","del","reflections:"+k,"small")}</details>`).join(""):`<p class="note">Earlier reflections will appear here.</p>`}`;
+},
+growth(){
+  const count=(a,n)=>Array.from({length:n},(_,i)=>S.days[ymd(addDays(new Date(),-i))]?.[a]).filter(Boolean).length;
+  const acts={...ACT,...Object.fromEntries(S.goals.map(g=>[g.id,g.name]))};
+  const active=Object.values(S.days).filter(d=>Object.values(d).some(Boolean)).length;
+  const fin=CHALLENGES.filter(c=>(S.challenges[c.id]||[]).length>=c.days.length);
+  const miles=[[active>=1,"First step taken"],[active>=7,"7 days of practice"],[active>=30,"30 days of practice"],[Object.keys(reflections).length>=5,"5 reflections written"],[S.memorized.length>=3,"3 verses memorized"]].filter(x=>x[0]);
+  return `<h1>My growth</h1><p class="note">Missed days are not failures. Begin again whenever you like.</p><div class="scroll"><table><tr><th>Practice</th><th>7 days</th><th>30 days</th></tr>${Object.entries(acts).map(([a,l])=>`<tr><td>${esc(l)}</td><td>${count(a,7)}</td><td>${count(a,30)}</td></tr>`).join("")}</table></div>
+  <h2>Personal goals</h2><div class="chips">${S.goals.map(g=>btn(((S.days[today()]||{})[g.id]?"✓ ":"")+esc(g.name),"toggle",g.id,"chip")+btn("✕","delgoal",g.id,"chip")).join("")||`<p class="note">Add a goal to track it daily.</p>`}</div>
+  <form data-form="goal"><label for="gn">New goal</label><input id="gn" maxlength="60" required><button>Add goal</button></form>
+  <h2>Completed challenges</h2><p>${fin.map(c=>c.name).join(", ")||"None yet."}</p><h2>Milestones</h2><p>${miles.map(x=>x[1]).join(" · ")||"Your first one is a single activity away."}</p>${nav("Reflection history","reflect")}`;
+},
+challenges(id,d){
+  const c=CHALLENGES.find(x=>x.id===id);
+  if(!c)return `<h1>Grow Stronger in Faith</h1><div class="stack">${CHALLENGES.map(x=>nav(`${x.name}<small>${x.aim} · ${(S.challenges[x.id]||[]).length}/${x.days.length}</small>`,"challenges-"+x.id)).join("")}</div>`;
+  const done=S.challenges[id]||[];
+  let i=d?+d:c.days.findIndex((_,j)=>!done.includes(j)); if(i<0||!c.days[i])i=0;
+  const [v,lesson,act,prayer]=c.days[i];
+  return `${nav("All challenges","challenges","small")}<h1>${c.name}</h1><div class="chips">${c.days.map((_,j)=>nav((done.includes(j)?"✓":"")+(j+1),`challenges-${id}-${j}`,"chip"+(j===i?" on":""))).join("")}</div>
+  <h2>Day ${i+1}</h2>${verseCard(v)}<p>${lesson}</p><section><h2>Practise</h2><p>${act}</p></section><section><h2>Pray</h2><p>${prayer}</p></section>${btn(done.includes(i)?"✓ Completed (undo)":"Mark day complete","cday",id+":"+i,"gold")}`;
+},
+reminders(){
+  const R=S.reminders;
+  return `<h1>Daily reminders</h1><p class="lead">This app can't send notifications itself. Add your reminders to your phone's calendar and the calendar will alert you, even when the app is closed.</p>
+  <p class="note">If you change or turn off reminders later, delete the old "A quiet moment" events in your calendar.</p>
+  ${btn(R.on?"Reminders are on (tap to turn off)":"Reminders are off (tap to turn on)","ron")}
+  <label for="freq">How often</label><select id="freq">${[["daily","Every day"],["weekdays","Weekdays"],["weekly","Sundays"]].map(([v,l])=>`<option value="${v}" ${R.freq===v?"selected":""}>${l}</option>`).join("")}</select>
+  ${R.list.map((x,i)=>`<article><h3>${esc(x.cat)}</h3><p>${esc(x.text)}</p><label for="t${i}">Time</label><input type="time" id="t${i}" data-time="${i}" value="${x.time}"><div class="row">${btn(x.on?"✓ Included":"Excluded","rtoggle",i)}${btn("Delete","rdel",i,"small")}</div></article>`).join("")||`<p class="note">No reminders yet. Add one below.</p>`}
+  <form data-form="reminder"><h2>Create your own</h2><label for="rc">Category</label><select id="rc"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Spiritual</option><option>Fasting</option><option>Church</option></select><label for="rt">Time</label><input type="time" id="rt" value="12:00" required><label for="rx">Message</label><input id="rx" maxlength="120" required><button>Add reminder</button></form>
+  ${btn("Add to my calendar (.ics file)","ics","","gold")}`;
+},
+ethiopian(){
+  const now=new Date(),x=toEth(now),Y=now.getFullYear();
+  const E=fasika(Y)<now?fasika(Y+1):fasika(Y);
+  const up=Array.from({length:45},(_,i)=>addDays(now,i)).map(d=>({d,e:toEth(d)})).filter(o=>SAINTS[o.e.d]).slice(0,8);
+  const fast=fastToday(now);
+  return `<h1>Ethiopian Orthodox</h1><p class="lead">${ETM[x.m-1]} ${x.d}, ${x.y} (Ethiopian calendar)</p><section><h2>Today</h2><p>${fast||"No fast listed today."}</p>${SAINTS[x.d]?`<p>Commemoration: ${SAINTS[x.d]}</p>`:""}</section>
+  <section><h2>Next Fasika ${E.getFullYear()}</h2><p>Great Lent begins ${fmt(addDays(E,-55))}. Nineveh begins ${fmt(addDays(E,-69))}. Fasika is ${fmt(E)}.</p></section>
+  <h2>Coming commemorations</h2>${up.map(o=>`<p>${fmt(o.d)} · ${SAINTS[o.e.d]}</p>`).join("")}
+  <p class="note">A simplified guide. Please confirm fasts, feasts and readings with your priest or parish calendar. Fasting rules also depend on age and health.</p>
+  <h2>Readings for reflection</h2><div class="stack">${["psa51","luk15","mat58"].map(k=>nav(V[k].r,"scripture-"+k)).join("")}</div>
+  <p class="note">Ge'ez prayer texts are not included yet, to avoid errors. Copy ones from your church's prayer book into your journal.</p>${nav("Open prayers and journal","pray")}${nav("Add a fasting or church reminder","reminders")}`;
+},
+settings(){
+  return `<h1>Settings and privacy</h1><label for="trad">Christian tradition</label><select id="trad"><option value="">Choose…</option>${TRADITIONS.map(t=>`<option ${S.tradition===t?"selected":""}>${t}</option>`).join("")}</select>
+  <label for="tr">Preferred translation</label>${trSelect()}
+  <label for="theme">Appearance</label><select id="theme">${[["","Match my phone"],["light","Light"],["dark","Dark"]].map(([v,l])=>`<option value="${v}" ${S.theme===v?"selected":""}>${l}</option>`).join("")}</select>
+  <h2>Your privacy</h2><p>${WEB?"Your journal, reflections and progress are saved only in this browser on this device. They are not sent to us. Anyone who can use this browser can read them, and clearing website data erases them.":mode==="cloud"?"Journal entries, reflections and progress are saved in a private space for your Claude account. Nothing is shown publicly or sold by this app. Companion chats aren't saved by the app.":"Your entries stay on this device. Companion chats aren't saved by the app."}</p>
+  ${btn("Download my entries","export")}${btn("Delete all my data","wipe","","danger")}`;
+}
+};
+const trSelect=()=>`<select id="tr">${TRANSLATIONS.map(t=>`<option ${S.translation===t?"selected":""}>${t}</option>`).join("")}</select>`;
+function verseList(q){
+  const hits=Object.entries(V).filter(([,v])=>(v.r+v.c+v.t+v.e).toLowerCase().includes(q.toLowerCase()));
+  if(!hits.length)return `<p class="note">No verses match. Try "anger", "fear" or "Psalm".</p>`;
+  return [...new Set(hits.map(h=>h[1].c))].map(c=>`<h2>${c}</h2><div class="stack">${hits.filter(h=>h[1].c===c).map(([k,v])=>nav(v.r,"scripture-"+k)).join("")}</div>`).join("");
+}
+function render(keep){
+  const y=scrollY,[v,a,b]=route();
+  $("main").innerHTML=(views[v]||views.home)(a,b);
+  const tab=["home","help","scripture","pray","ask"].includes(v)?v:"more";
+  document.querySelectorAll("nav a").forEach(x=>x.toggleAttribute("aria-current",x.hash==="#"+tab));
+  banner(); scrollTo(0,keep?y:0);
+}
+
+/* ---------- companion ---------- */
+let chat=[],busy=false;
+async function ask(q){
+  if(busy||!sample)return; busy=true;
+  chat.push({role:"user",content:q});
+  const history=chat.slice(-9).map(m=>({...m}));
+  history[0]={role:history[0].role,content:`You are a gentle Christian study companion inside an app. You are an AI: never claim or role-play to be God, Jesus, the Holy Spirit, a priest or a pastor, never claim to forgive sins, and point to confession and pastoral guidance where fitting. User's tradition: ${S.tradition||"not stated"}; respect its beliefs and don't present one tradition's practice as required for all. Label parts "Scripture:" (give the reference; quote only KJV and only if certain of the wording, otherwise paraphrase and say so), "Interpretation:" and "Suggestion:". Never shame. If there is any sign of self-harm or danger, urge calling or texting 9-8-8 (Canada/US) or emergency services first. Plain text, no markdown, under 220 words.\n\n${history[0].content}`};
+  if(history[0].role!=="user")history.shift();
+  const reply={role:"assistant",content:""};chat.push(reply);render(true);
+  const show=()=>{const b=$("#chat .bubble:last-child");if(b)b.textContent=reply.content};
+  try{const r=await sample(history,{cache:false,onText:({text})=>{reply.content=text;show()}});reply.content=r.text}
+  catch(e){reply.content=e.code==="rate_limited"?"Too many requests for now. Please try again later.":e.code==="not_granted"?"The companion needs your permission to use Claude. Reopen the app to allow it.":"I couldn't answer just now. Please try again."}
+  busy=false;if(route()[0]==="ask")render(true);
+}
+
+/* ---------- actions ---------- */
+async function download(filename,data){
+  if(WEB){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:filename.endsWith(".ics")?"text/calendar":"application/json"}));a.download=filename;document.body.append(a);a.click();a.remove();return}
+  if(!dl){toast("Downloading isn't available in this view.");return}
+  try{await dl.save({filename,data});toast("Saved. Open the file to use it.")}catch(e){if(e.code!=="declined")toast("This view couldn't save the file. Try opening the app in Safari.")}
+}
+function ics(){
+  const R=S.reminders,list=R.list.filter(x=>x.on);
+  if(!R.on||!list.length){toast("Turn reminders on and include at least one.");return}
+  const clean=s=>s.replace(/[\\;,]/g,"\\$&").replace(/\n/g," ");
+  const rule={daily:"FREQ=DAILY",weekdays:"FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR",weekly:"FREQ=WEEKLY;BYDAY=SU"}[R.freq];
+  let start=new Date(); if(R.freq==="weekly")start=addDays(start,(7-start.getDay())%7); if(R.freq==="weekdays")while([0,6].includes(start.getDay()))start=addDays(start,1);
+  const stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,"");
+  const ev=list.map((x,i)=>["BEGIN:VEVENT",`UID:walk-${i}-${x.cat}@walkwithgod`,"DTSTAMP:"+stamp,`DTSTART:${ymd(start).replace(/-/g,"")}T${x.time.replace(":","")}00`,"DURATION:PT5M","RRULE:"+rule,"SUMMARY:A quiet moment","DESCRIPTION:"+clean(x.text),"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:A quiet moment","TRIGGER:PT0M","END:VALARM","END:VEVENT"].join("\r\n"));
+  download("walk-reminders.ics",["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Walk With God//EN",...ev,"END:VCALENDAR"].join("\r\n"));
+}
+let armed="";
+const acts={
+  timer(a){const [s,id]=a.split(":");runTimer(+s,id);return false},
+  toggle(a){mark(a,!(S.days[today()]||{})[a])},
+  did(a){mark(a);toast("Marked for today.")},
+  memo(id){S.memorized=S.memorized.includes(id)?S.memorized.filter(x=>x!==id):[...S.memorized,id];mark("memorize")},
+  cday(a){const [c,i]=a.split(":"),n=+i,l=S.challenges[c]||[];S.challenges[c]=l.includes(n)?l.filter(x=>x!==n):[...l,n];location.hash="challenges-"+c+"-"+n;saveState()},
+  delgoal(id){S.goals=S.goals.filter(g=>g.id!==id);saveState()},
+  ron(){S.reminders.on=!S.reminders.on;saveState()},
+  rtoggle(i){S.reminders.list[i].on=!S.reminders.list[i].on;saveState()},
+  rdel(i){S.reminders.list.splice(+i,1);saveState()},
+  ics(){ics();return false},
+  suggest(q){ask(q);return false},
+  export(){download("walk-with-god-entries.json",JSON.stringify({journal,reflections,progress:S.days},null,2));return false},
+  del(a,el){if(armed!==a){armed=a;el.textContent="Tap again to delete";return false}const [c,k]=a.split(":");saveItem(c,k,null);armed=""},
+  wipe(a,el){if(armed!=="wipe"){armed="wipe";el.textContent="Tap again to erase everything";return false}
+    Object.keys(journal).forEach(k=>saveItem("journal",k,null));Object.keys(reflections).forEach(k=>saveItem("reflections",k,null));S=defaults();chat=[];saveState();applyTheme();armed="";toast("Your data was deleted.")}
+};
+const ready=()=>{if(mode==="loading"){toast("Still loading, one moment.");return false}if(mode==="error"){toast("Saving is off. Reopen the app.");return false}return true};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;if(!["timer","suggest"].includes(a)&&!ready())return;if(acts[a](b.dataset.arg,b)!==false)render(true)});
+document.addEventListener("submit",e=>{
+  e.preventDefault();const f=e.target.dataset.form,val=id=>$("#"+id).value.trim();
+  if(f==="ask"){const q=val("ai");if(q&&!busy)ask(q);return}
+  if(!ready())return;
+  if(f==="journal"){if(!val("jb"))return;saveItem("journal",String(Date.now()),{title:val("jt"),body:val("jb"),date:today()});mark("prayer");toast("Prayer saved.")}
+  if(f==="reflect"){const a=[0,1,2,3,4,5].map(i=>val("r"+i));if(!a.some(Boolean)){toast("Write at least one answer first.");return}saveItem("reflections",today(),{a});mark("reflect");toast("Reflection saved.")}
+  if(f==="goal"){if(!val("gn"))return;S.goals.push({id:"g"+Date.now(),name:val("gn")});saveState()}
+  if(f==="reminder"){if(!val("rx"))return;S.reminders.list.push({time:val("rt"),cat:val("rc"),text:val("rx"),on:true});saveState();toast("Reminder added.")}
+  render(true);
+});
+document.addEventListener("input",e=>{if(e.target.id==="q")$("#list").innerHTML=verseList(e.target.value)});
+document.addEventListener("change",e=>{
+  const t=e.target,key={tr:"translation",trad:"tradition",theme:"theme"}[t.id];
+  if(!key&&t.id!=="freq"&&!t.dataset.time)return;
+  if(!ready())return;
+  if(key){S[key]=t.value;applyTheme()} else if(t.id==="freq")S.reminders.freq=t.value; else if(t.value)S.reminders.list[t.dataset.time].time=t.value;
+  saveState(); if(key==="translation")render(true);
+});
+addEventListener("hashchange",()=>{armed="";render()});
+boot();
+</script>
+
+</body></html>
